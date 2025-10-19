@@ -1,0 +1,381 @@
+{
+  "ticker": "AAPL",
+  "company_name": "Apple Inc.",
+  "generated_at": "2025-10-12T12:17:37.802471Z",
+  "company_overview": "Apple Inc. is a world-renowned technology company specializing in the design, manufacture, and marketing of consumer electronics, including the iPhone, Mac, iPad, and wearables. A significant and growing part of its business is its Services division, which encompasses the App Store, Apple Music, iCloud, and Apple Pay, fostering a deeply integrated ecosystem. The company holds a dominant market position in the premium consumer electronics space, serving a global customer base that includes consumers, businesses, and government entities.",
+  "financial_health": {
+    "current_metrics": {
+      "pe_ratio": 37.16212,
+      "eps": 6.6,
+      "debt_to_equity": 154.486,
+      "profit_margins": 0.24295999,
+      "revenue_growth": 0.096,
+      "market_cap": 3639902470144,
+      "beta": 1.094,
+      "dividend_yield": 0.42
+    },
+    "quarterly_trends": [],
+    "analysis": {
+      "pe_rating": "Overvalued",
+      "pe_color": "red",
+      "pe_analysis": "P/E ratio of 37.16 suggests the stock is overvalued compared to industry averages.",
+      "debt_rating": "High Risk",
+      "debt_color": "red",
+      "debt_analysis": "Debt-to-Equity ratio of 154.49 indicates high risk.",
+      "profitability": "Highly Profitable",
+      "profit_color": "green",
+      "profit_analysis": "Profit margin of 24.3% indicates highly profitable.",
+      "growth_rating": "Moderate Growth",
+      "growth_color": "yellow",
+      "growth_analysis": "Revenue growth of 9.6% indicates moderate growth.",
+      "overall_health": "Fair",
+      "health_summary": "Strengths include strong profitability concerns include high valuation, high debt burden."
+    }
+  },
+  "news_sentiment": {
+    "positive_pct": 20,
+    "neutral_pct": 70,
+    "negative_pct": 10,
+    "weighted_score": 0.1182,
+    "total_articles_analyzed": 10
+  },
+  "news_articles": [
+    {
+      "id": "https://www.fool.com/investing/2025/10/12/apple-aapl-investor-keep-an-eye-on-this-number/",
+      "title": "Every Apple (AAPL) Investor Should Keep an Eye on This Number",
+      "sentiment": "neutral",
+      "score": 0,
+      "confidence": 0.9221,
+      "text_preview": "Every Apple (AAPL) Investor Should Keep an Eye on This Number. Hardware gets all the attention, but Apple's business depends on success in another are..."
+    },
+    {
+      "id": "https://www.fool.com/investing/2025/10/12/does-warren-buffett-know-something-wall-street-doe/",
+      "title": "Does Warren Buffett Know Something Wall Street Doesn't? The Billionaire Legend Dumps $122 Billion of...",
+      "sentiment": "neutral",
+      "score": 0,
+      "confidence": 0.8015,
+      "text_preview": "Does Warren Buffett Know Something Wall Street Doesn't? The Billionaire Legend Dumps $122 Billion of This Key Holding While Buying $4 Billion of These..."
+    },
+    {
+      "id": "https://www.fool.com/investing/2025/10/12/where-will-apple-aapl-be-in-5-years/",
+      "title": "Where Will Apple (AAPL) Be in 5 Years?",
+      "sentiment": "neutral",
+      "score": 0,
+      "confidence": 0.6925,
+      "text_preview": "Where Will Apple (AAPL) Be in 5 Years?. Apple is a wonderful company, and it remains Berkshire's biggest holding."
+    },
+    {
+      "id": "https://www.fool.com/investing/2025/10/12/meet-the-stock-split-stock-that-soared-by-470-over/",
+      "title": "Meet the Potential Stock-Split Stock That Soared by 470% Over the Past 15 Years. Now, It's Poised to...",
+      "sentiment": "positive",
+      "score": 0.7911,
+      "confidence": 0.7911,
+      "text_preview": "Meet the Potential Stock-Split Stock That Soared by 470% Over the Past 15 Years. Now, It's Poised to Join Nvidia, Apple, Microsoft, Amazon, Alphabet, ..."
+    },
+    {
+      "id": "https://www.fool.com/investing/2025/10/12/if-i-could-only-buy-and-hold-a-single-stock-this-w/",
+      "title": "If I Could Only Buy and Hold a Single Stock, This Would Be It",
+      "sentiment": "neutral",
+      "score": 0,
+      "confidence": 0.5156,
+      "text_preview": "If I Could Only Buy and Hold a Single Stock, This Would Be It. This contrarian pick has richly rewarded shareholders over the years."
+    },
+    {
+      "id": "https://www.fool.com/investing/2025/10/12/meta-powerful-new-competition-for-ai-wearable/",
+      "title": "Meta Just Got Some Powerful New Competition for AI-Enhanced Wearables",
+      "sentiment": "neutral",
+      "score": 0,
+      "confidence": 0.5137,
+      "text_preview": "Meta Just Got Some Powerful New Competition for AI-Enhanced Wearables. Here's why its dominance in this niche might come to an abrupt end."
+    },
+    {
+      "id": "https://www.fool.com/investing/2025/10/12/mark-zuckerberg-just-got-some-powerful-new-competi/",
+      "title": "Mark Zuckerberg Just Got Some Powerful New Competition for AI-Enhanced Wearables",
+      "sentiment": "neutral",
+      "score": 0,
+      "confidence": 0.6238,
+      "text_preview": "Mark Zuckerberg Just Got Some Powerful New Competition for AI-Enhanced Wearables. Here's why his dominance in this niche might come to an abrupt end."
+    },
+    {
+      "id": "https://uk.finance.yahoo.com/news/over-50s-jobs-recruitment-work-retirement-050027099.html",
+      "title": "'My company is helping thousands of over-50s feel inspired and not retired'",
+      "sentiment": "neutral",
+      "score": 0,
+      "confidence": 0.5952,
+      "text_preview": "'My company is helping thousands of over-50s feel inspired and not retired'. Lyndsey Simpson's firm 55/Redefined campaigns for age diversity and inclu..."
+    },
+    {
+      "id": "https://finance.yahoo.com/news/where-mp-materials-headed-stunning-180518228.html",
+      "title": "Where Is MP Materials Headed After Stunning 378% Rally and Apple Partnership News?",
+      "sentiment": "positive",
+      "score": 0.8837,
+      "confidence": 0.8837,
+      "text_preview": "Where Is MP Materials Headed After Stunning 378% Rally and Apple Partnership News?. If you’re eyeing MP Materials and wondering where the stock is hea..."
+    },
+    {
+      "id": "https://www.fool.com/investing/2025/10/11/ishares-semiconductor-etf-bull-vs-bear/",
+      "title": "iShares Semiconductor ETF: Bull vs. Bear",
+      "sentiment": "negative",
+      "score": -0.4933,
+      "confidence": 0.4933,
+      "text_preview": "iShares Semiconductor ETF: Bull vs. Bear. This high-flying ETF has nearly tripled in five years, but some tech stock valuations are becoming overexten..."
+    }
+  ],
+  "web_research": {
+    "news_articles": [
+      {
+        "title": "Every Apple (AAPL) Investor Should Keep an Eye on This Number",
+        "description": "Hardware gets all the attention, but Apple's business depends on success in another area.",
+        "url": "https://www.fool.com/investing/2025/10/12/apple-aapl-investor-keep-an-eye-on-this-number/",
+        "published_at": "2025-10-12T11:20:00Z",
+        "source": "Motley Fool"
+      },
+      {
+        "title": "Does Warren Buffett Know Something Wall Street Doesn't? The Billionaire Legend Dumps $122 Billion of This Key Holding While Buying $4 Billion of These Out-of-Favor Stocks.",
+        "description": "Buffett loves these companies with wide moats but beaten-down stock prices.",
+        "url": "https://www.fool.com/investing/2025/10/12/does-warren-buffett-know-something-wall-street-doe/",
+        "published_at": "2025-10-12T10:15:00Z",
+        "source": "Motley Fool"
+      },
+      {
+        "title": "Where Will Apple (AAPL) Be in 5 Years?",
+        "description": "Apple is a wonderful company, and it remains Berkshire's biggest holding.",
+        "url": "https://www.fool.com/investing/2025/10/12/where-will-apple-aapl-be-in-5-years/",
+        "published_at": "2025-10-12T09:12:00Z",
+        "source": "Motley Fool"
+      },
+      {
+        "title": "Meet the Potential Stock-Split Stock That Soared by 470% Over the Past 15 Years. Now, It's Poised to Join Nvidia, Apple, Microsoft, Amazon, Alphabet, Meta, and Tesla in the $1 Trillion Club by 2026.",
+        "description": "This historically low-tech business is getting a digital upgrade.",
+        "url": "https://www.fool.com/investing/2025/10/12/meet-the-stock-split-stock-that-soared-by-470-over/",
+        "published_at": "2025-10-12T08:35:00Z",
+        "source": "Motley Fool"
+      },
+      {
+        "title": "If I Could Only Buy and Hold a Single Stock, This Would Be It",
+        "description": "This contrarian pick has richly rewarded shareholders over the years.",
+        "url": "https://www.fool.com/investing/2025/10/12/if-i-could-only-buy-and-hold-a-single-stock-this-w/",
+        "published_at": "2025-10-12T08:30:00Z",
+        "source": "Motley Fool"
+      },
+      {
+        "title": "Meta Just Got Some Powerful New Competition for AI-Enhanced Wearables",
+        "description": "Here's why its dominance in this niche might come to an abrupt end.",
+        "url": "https://www.fool.com/investing/2025/10/12/meta-powerful-new-competition-for-ai-wearable/",
+        "published_at": "2025-10-12T08:10:00Z",
+        "source": "Motley Fool"
+      },
+      {
+        "title": "Mark Zuckerberg Just Got Some Powerful New Competition for AI-Enhanced Wearables",
+        "description": "Here's why his dominance in this niche might come to an abrupt end.",
+        "url": "https://www.fool.com/investing/2025/10/12/mark-zuckerberg-just-got-some-powerful-new-competi/",
+        "published_at": "2025-10-12T08:09:00Z",
+        "source": "Motley Fool"
+      },
+      {
+        "title": "'My company is helping thousands of over-50s feel inspired and not retired'",
+        "description": "Lyndsey Simpson's firm 55/Redefined campaigns for age diversity and inclusion and is 'age enabling' some of the world’s largest brands",
+        "url": "https://uk.finance.yahoo.com/news/over-50s-jobs-recruitment-work-retirement-050027099.html",
+        "published_at": "2025-10-12T05:00:27Z",
+        "source": "Yahoo Finance UK"
+      },
+      {
+        "title": "Where Is MP Materials Headed After Stunning 378% Rally and Apple Partnership News?",
+        "description": "If you’re eyeing MP Materials and wondering where the stock is headed next, you’re definitely not alone. Investors have been watching this company make some impressive moves, and the momentum is hard to ignore. With a jaw-dropping 378.0% return so far this year and a 339.9% gain over the past twelve months, those numbers could catch anyone’s attention. Even just in the past month, shares have surged 25.5%, with a 9.6% lift over the last week alone. What’s driving all this excitement? MP...",
+        "url": "https://finance.yahoo.com/news/where-mp-materials-headed-stunning-180518228.html",
+        "published_at": "2025-10-11T18:05:18Z",
+        "source": "Simply Wall St."
+      },
+      {
+        "title": "iShares Semiconductor ETF: Bull vs. Bear",
+        "description": "This high-flying ETF has nearly tripled in five years, but some tech stock valuations are becoming overextended.",
+        "url": "https://www.fool.com/investing/2025/10/11/ishares-semiconductor-etf-bull-vs-bear/",
+        "published_at": "2025-10-11T15:45:00Z",
+        "source": "Motley Fool"
+      }
+    ],
+    "company_info": {
+      "products_services": [
+        "Information limited - diverse business operations"
+      ],
+      "leadership": [
+        "Executive leadership team"
+      ],
+      "competitive_position": "Participant in the Technology sector",
+      "industry_trends": [],
+      "market_position": "Position determined by financial metrics and performance",
+      "business_summary": "Analysis focused on available financial data for Apple Inc."
+    },
+    "competitive_landscape": [
+      "Operates in the Technology sector",
+      "Faces competitive pressures from industry participants",
+      "Market position influenced by financial performance and strategy",
+      "Subject to industry trends and economic conditions"
+    ]
+  },
+  "growth_outlook": [
+    "The high-margin Services segment continues to be a primary growth driver, providing stable, recurring revenue streams.",
+    "Persistent innovation in core product lines like the iPhone and Apple Watch drives consistent hardware upgrade cycles.",
+    "Expansion opportunities exist in emerging markets where there is growing demand for premium consumer electronics.",
+    "Development of new product categories, such as augmented reality and artificial intelligence integration, presents long-term growth potential.",
+    "The current revenue growth of 9.6% indicates a moderate but healthy expansion trajectory for a company of its scale."
+  ],
+  "final_recommendation": "A 'Hold' recommendation is issued for Apple Inc. The company exhibits exceptional financial strength, evidenced by a robust profit margin of 24.3%. However, this is offset by significant risks, including a high valuation with a P/E ratio of 37.16 and a substantial debt burden reflected in its 154.49 Debt-to-Equity ratio. While Apple's market leadership and profitability are undeniable, the current stock price appears to fully incorporate these strengths, suggesting limited near-term upside for new capital.",
+  "risk_factors": [
+    "Valuation risk is a key concern, with a P/E ratio of 37.16 suggesting the stock is overvalued compared to industry peers, potentially limiting future returns.",
+    "The company carries a high level of debt, with a Debt-to-Equity ratio of 154.49, which could increase financial vulnerability during economic downturns.",
+    "Apple faces escalating regulatory scrutiny globally concerning its App Store practices and market dominance, which could result in significant fines or mandated changes to its business model.",
+    "Heavy reliance on a complex global supply chain, particularly concentrated in China, exposes the company to geopolitical tensions and potential production disruptions."
+  ],
+  "disclaimer": "AI-generated report for educational purposes only. Not financial advice. Investments are subject to market risks.",
+  "forecast_metrics": {
+    "current_price": 245.27,
+    "predicted_price": 231.35,
+    "expected_return_percent": -5.68,
+    "trend": "bearish",
+    "risk_level": "Low",
+    "time_horizon": "30 days",
+    "confidence": "95%",
+    "status": "completed",
+    "generated_at": "2025-10-12T12:21:15.108134+00:00"
+  },
+  "raw_forecast_data": {
+    "dates": [
+      "2025-10-11",
+      "2025-10-12",
+      "2025-10-13",
+      "2025-10-14",
+      "2025-10-15",
+      "2025-10-16",
+      "2025-10-17",
+      "2025-10-18",
+      "2025-10-19",
+      "2025-10-20",
+      "2025-10-21",
+      "2025-10-22",
+      "2025-10-23",
+      "2025-10-24",
+      "2025-10-25",
+      "2025-10-26",
+      "2025-10-27",
+      "2025-10-28",
+      "2025-10-29",
+      "2025-10-30",
+      "2025-10-31",
+      "2025-11-01",
+      "2025-11-02",
+      "2025-11-03",
+      "2025-11-04",
+      "2025-11-05",
+      "2025-11-06",
+      "2025-11-07",
+      "2025-11-08",
+      "2025-11-09"
+    ],
+    "base_case": [
+      253.00953674316406,
+      252.11663818359375,
+      251.1439971923828,
+      250.17808532714844,
+      249.25221252441406,
+      248.37185668945312,
+      247.53067016601562,
+      246.7192840576172,
+      245.92947387695312,
+      245.15530395507812,
+      244.3931427001953,
+      243.6409912109375,
+      242.89796447753906,
+      242.16366577148438,
+      241.43788146972656,
+      240.7205047607422,
+      240.01123046875,
+      239.3097686767578,
+      238.61566162109375,
+      237.92845153808594,
+      237.24774169921875,
+      236.572998046875,
+      235.90383911132812,
+      235.23985290527344,
+      234.58067321777344,
+      233.9259796142578,
+      233.2754669189453,
+      232.62890625,
+      231.98602294921875,
+      231.34671020507812
+    ],
+    "best_case": [
+      264.56522474330785,
+      263.63154488630903,
+      262.6144805268122,
+      261.6044526322219,
+      260.63629250161074,
+      259.71572823226086,
+      258.8361222518341,
+      257.9876777588507,
+      257.16179462953585,
+      256.35226609552535,
+      255.55529469956804,
+      254.7687902446055,
+      253.99182729987905,
+      253.22399101711756,
+      252.46505801648271,
+      251.71491660805538,
+      250.97324767778082,
+      250.23974806730706,
+      249.51393910555203,
+      248.79534212143363,
+      248.08354226668075,
+      247.37798109169762,
+      246.67825970391584,
+      245.98394729936155,
+      245.29466094116907,
+      244.61006555958096,
+      243.9298420405425,
+      243.25375104851264,
+      242.58150538084215,
+      241.91299334761186
+    ],
+    "worst_case": [
+      241.45384874302027,
+      240.60173148087847,
+      239.67351385795342,
+      238.75171802207495,
+      237.86813254721739,
+      237.0279851466454,
+      236.22521808019712,
+      235.4508903563837,
+      234.6971531243704,
+      233.9583418146309,
+      233.2309907008226,
+      232.5131921772695,
+      231.80410165519908,
+      231.1033405258512,
+      230.4107049229704,
+      229.726092913429,
+      229.04921325971918,
+      228.37978928620856,
+      227.71738413663547,
+      227.06156095473824,
+      226.41194113175675,
+      225.76801500205238,
+      225.1294185187404,
+      224.49575851118533,
+      223.8666854943778,
+      223.24189366893467,
+      222.62109179734813,
+      222.00406145148736,
+      221.39054051759535,
+      220.7804270625444
+    ],
+    "confidence_interval": 0.045672934502363205,
+    "model_info": {
+      "model": "Enhanced LSTM Neural Network",
+      "sequence_length": 60,
+      "epochs_trained": 20,
+      "final_loss": 0.001856861519627273,
+      "validation_loss": 0.0045672934502363205
+    }
+  }
+
+}
